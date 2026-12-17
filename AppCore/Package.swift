@@ -13,12 +13,12 @@ let package = Package(
         // The protocol and the shared UI pieces. The kit brings the generated protocol
         // code from the Buf Schema Registry, which
         // .swiftpm/configuration/registries.json tells SwiftPM how to find.
-        .package(url: "https://github.com/nklein/tributaries-swift-kit.git", branch: "develop"),
+        .package(url: "https://github.com/nklein/tributaries-swift-kit.git", exact: "0.5.20261217"),
         // The components the app serves.
-        .package(url: "https://github.com/nklein/tributaries-newton.git", branch: "develop"),
-        .package(url: "https://github.com/nklein/tributaries-metronome-av.git", branch: "develop"),
-        .package(url: "https://github.com/nklein/tributaries-ess.git", branch: "develop"),
-        .package(url: "https://github.com/nklein/tributaries-swift-base.git", branch: "develop"),
+        .package(url: "https://github.com/nklein/tributaries-newton.git", exact: "0.5.20261217"),
+        .package(url: "https://github.com/nklein/tributaries-metronome-av.git", exact: "0.5.20261217"),
+        .package(url: "https://github.com/nklein/tributaries-ess.git", exact: "0.5.20261217"),
+        .package(url: "https://github.com/nklein/tributaries-swift-base.git", exact: "0.5.20261217"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.6.0"),
     ],
     targets: [

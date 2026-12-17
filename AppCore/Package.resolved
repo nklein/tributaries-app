@@ -1,5 +1,5 @@
 {
-  "originHash" : "b4fa9dfbd127deb7249760f092dde9444f7c981e1e62d4bdfbd1f7fa539c67f6",
+  "originHash" : "1d5eaaf3707f6a9bc9c195ad85d5b87b394b498ed174b709240e0e6b69f47b71",
   "pins" : [
     {
       "identity" : "buf.bufbuild_protovalidate_apple_swift",
@@ -30,7 +30,7 @@
       "kind" : "registry",
       "location" : "",
       "state" : {
-        "version" : "2.5.0-20261211223134-5cd4ed1fd65f.1"
+        "version" : "2.5.0-00000000000000-90a2b50325b2.1"
       }
     },
     {
@@ -245,8 +245,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nklein/tributaries-ess.git",
       "state" : {
-        "branch" : "develop",
-        "revision" : "13bec30dafd9057d1ee0478561200e6654b3d705"
+        "revision" : "10ecfe6c71b7c8aa47f382458a55b1440e77fe9c",
+        "version" : "0.5.20261217"
       }
     },
     {
@@ -254,8 +254,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nklein/tributaries-metronome-av.git",
       "state" : {
-        "branch" : "develop",
-        "revision" : "376b39488b6198a152d96d8ea90a722ca87d41ac"
+        "revision" : "a662280c63931ec6b96c4657dd9c4c7368a2b917",
+        "version" : "0.5.20261217"
       }
     },
     {
@@ -263,8 +263,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nklein/tributaries-newton.git",
       "state" : {
-        "branch" : "develop",
-        "revision" : "fbf1fd7d08b6dd7c22904d3f48395f6743ca8827"
+        "revision" : "d9808e27ae9532dadd1a5e1629a8d4f186d84204",
+        "version" : "0.5.20261217"
       }
     },
     {
@@ -272,8 +272,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nklein/tributaries-swift-base.git",
       "state" : {
-        "branch" : "develop",
-        "revision" : "1e91d919e09a7fac763830167576f92da4f6a632"
+        "revision" : "6cbb69333a1e42e3b5cfb5d61da688754421c44a",
+        "version" : "0.5.20261217"
       }
     },
     {
@@ -281,8 +281,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nklein/tributaries-swift-kit.git",
       "state" : {
-        "branch" : "develop",
-        "revision" : "73c051795e563942fd29767dcacfdc1d8a1bea16"
+        "revision" : "f0ec1104537a0071653dcd69ee4cb9ea983ccb7c",
+        "version" : "0.5.20261217"
       }
     }
   ],
