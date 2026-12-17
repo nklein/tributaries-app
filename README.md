@@ -1,6 +1,6 @@
 # tributaries-app
 
-One app for macOS and iPadOS that serves every Swift Tributaries component and shows
+One app for macOS, iPadOS, and iOS that serves every Swift Tributaries component and shows
 each instance as a tab:
 
 | Factory | From |
@@ -13,7 +13,7 @@ each instance as a tab:
 ## Running it
 
 Open `Tributaries.xcodeproj` in Xcode 16 or later, choose your team under Signing &
-Capabilities, pick "My Mac" or an iPad, and run. The bundle ID is
+Capabilities, pick "My Mac", an iPad, or an iPhone, and run. The bundle ID is
 `com.nklein.tributaries`.
 
 The app finds control planes on the local network by DNS-SD (`_tributaries._tcp`), and
@@ -39,7 +39,7 @@ toolbar's overlay button, or ⇧⌘O, cycles it through three states:
 
 It keeps emitting in every state.
 
-On iPadOS, the app stops serving when it goes to the background, since it would be
+On iPadOS and iOS, the app stops serving when it goes to the background, since it would be
 suspended anyway: it unregisters, and its instances exit. It starts again when it comes
 back. On the Mac, it serves until it quits.
 

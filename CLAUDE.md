@@ -1,6 +1,6 @@
 # tributaries-app
 
-The shared SwiftUI app for macOS and iPadOS. It serves every Swift component's
+The shared SwiftUI app for macOS, iPadOS, and iOS (iPhone). It serves every Swift component's
 factories from one `ComponentHost`, and shows each instance's surface as a tab, with
 overlays (dots) drawn over the selected tab. See `README.md` for running it.
 
