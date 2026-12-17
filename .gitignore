@@ -1,0 +1,8 @@
+.build/
+.swiftpm/*
+!.swiftpm/configuration/
+AppCore/.swiftpm/*
+!AppCore/.swiftpm/configuration/
+xcuserdata/
+DerivedData/
+.DS_Store
