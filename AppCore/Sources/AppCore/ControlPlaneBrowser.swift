@@ -130,15 +130,17 @@ private func resolve(_ endpoint: NWEndpoint, ipv4Only: Bool, timeout: Duration) 
 /// An endpoint as `host:port`, with an IPv6 host in brackets.
 func hostPort(_ endpoint: NWEndpoint) -> String? {
     guard case let .hostPort(host, port) = endpoint else { return nil }
+    // Network gives an address with the interface it was found on, such as
+    // 192.168.1.5%en0. gRPC can't resolve that, and doesn't need it: drop it.
+    func unscoped(_ address: CustomDebugStringConvertible) -> String {
+        let text = "\(address)"
+        return text.firstIndex(of: "%").map { String(text[..<$0]) } ?? text
+    }
     switch host {
     case let .ipv4(address):
-        return "\(address):\(port.rawValue)"
+        return "\(unscoped(address)):\(port.rawValue)"
     case let .ipv6(address):
-        var text = "\(address)"
-        // A scope such as %en0 can't go in an endpoint the kit parses; a global
-        // address doesn't have one.
-        if let percent = text.firstIndex(of: "%") { text = String(text[..<percent]) }
-        return "[\(text)]:\(port.rawValue)"
+        return "[\(unscoped(address))]:\(port.rawValue)"
     case let .name(name, _):
         return "\(name):\(port.rawValue)"
     @unknown default:

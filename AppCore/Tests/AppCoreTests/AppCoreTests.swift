@@ -258,6 +258,8 @@ struct AppModelTests {
 struct EndpointTests {
     @Test func hostPortFormats() {
         #expect(hostPort(.hostPort(host: "192.168.1.5", port: 5700)) == "192.168.1.5:5700")
+        // As NWConnection reports a LAN peer: with the interface it was reached on.
+        #expect(hostPort(.hostPort(host: .ipv4(IPv4Address("192.168.1.5%en0")!), port: 5700)) == "192.168.1.5:5700")
         #expect(hostPort(.hostPort(host: "2001:db8::5", port: 5700)) == "[2001:db8::5]:5700")
         #expect(hostPort(.hostPort(host: "fe80::1%lo0", port: 5700)) == "[fe80::1]:5700")
         #expect(hostPort(.service(name: "x", type: "_tributaries._tcp", domain: "local.", interface: nil)) == nil)
