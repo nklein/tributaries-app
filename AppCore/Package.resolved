@@ -264,7 +264,7 @@
       "location" : "https://github.com/nklein/tributaries-newton.git",
       "state" : {
         "branch" : "develop",
-        "revision" : "ddb206f9a582f75a4b71e3b9243f5d54842e4cf6"
+        "revision" : "972fffbc10f2d54632f049048a5712257c55122f"
       }
     },
     {
@@ -273,7 +273,7 @@
       "location" : "https://github.com/nklein/tributaries-swift-base.git",
       "state" : {
         "branch" : "develop",
-        "revision" : "8f52c84f5de12fce2a9c18091835f620c7c82fe0"
+        "revision" : "af2fcdb4611e1fe891da0dec88eca8495f2f7e73"
       }
     },
     {
@@ -282,7 +282,7 @@
       "location" : "https://github.com/nklein/tributaries-swift-kit.git",
       "state" : {
         "branch" : "develop",
-        "revision" : "3d1f0f49c17854cafadddd516c27082582e21a60"
+        "revision" : "73c051795e563942fd29767dcacfdc1d8a1bea16"
       }
     }
   ],
