@@ -14,7 +14,9 @@ Tributaries.xcodeproj/   kept by hand, not generated: one multiplatform app targ
   project.xcworkspace/xcshareddata/swiftpm/configuration/registries.json
                          the Buf registry, for Xcode's package resolution
   xcshareddata/xcschemes/Tributaries.xcscheme
-Tributaries/             synchronized with the target: TributariesApp.swift and Info.plist
+Tributaries/             synchronized with the target: TributariesApp.swift, Info.plist,
+                         and Assets.xcassets (AppIcon: one 1024 image for iOS, and the
+                         rounded-square Mac sizes)
 AppCore/                 the local package with all the logic
   Package.swift          depends on the kit and the four component repos, at develop
   .swiftpm/configuration/registries.json   the Buf registry, for `swift build`
