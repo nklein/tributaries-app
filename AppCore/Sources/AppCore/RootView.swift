@@ -14,6 +14,21 @@ public struct RootView: View {
     private var mode: OverlayMode { model.settings.overlayMode }
 
     public var body: some View {
+        #if os(iOS)
+        // On iOS a toolbar shows only inside a navigation stack; without one, the
+        // overlay and Settings buttons silently vanish.
+        NavigationStack {
+            content
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbarBackground(.black, for: .navigationBar)
+                .toolbarColorScheme(.dark, for: .navigationBar)
+        }
+        #else
+        content
+        #endif
+    }
+
+    private var content: some View {
         VStack(spacing: 0) {
             if !surfaces.tabs.isEmpty {
                 TabStrip(surfaces: surfaces)
